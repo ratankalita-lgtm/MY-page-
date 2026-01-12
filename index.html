@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ratan Kalita - Full Stack Developer and Python Enthusiast specializing in Data Analysis and Web Development.">
+    <title>Ratan Kalita | Developer Portfolio</title>
+    <style>
+        :root {
+            --bg-body: #0f172a;
+            --bg-card: #1e293b;
+            --text-main: #94a3b8;
+            --text-header: #f8fafc;
+            --accent: #38bdf8; /* Cyan */
+            --accent-secondary: #818cf8; /* Indigo */
+            --code-bg: #020617;
+            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --font-mono: "Fira Code", "Courier New", Courier, monospace;
+        }
+
+        * { box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth; /* Enables smooth scrolling for anchor links */
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, .mono { font-family: var(--font-mono); color: var(--text-header); }
+        
+        a { color: var(--accent); text-decoration: none; transition: 0.2s; }
+        a:hover { color: var(--accent-secondary); }
+        /* Accessibility: Focus styles for keyboard navigation */
+        a:focus { outline: 2px dashed var(--accent); outline-offset: 4px; }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Hero Section With Avatar */
+        header { padding: 6rem 0 4rem; display: flex; align-items: center; gap: 2rem;}
+        .avatar { 
+            width: 150px; height: 150px; 
+            border-radius: 50%; 
+            border: 3px solid var(--accent);
+            object-fit: cover; 
+            flex-shrink: 0;
+        }
+        h1 { font-size: 3.5rem; margin: 0; letter-spacing: -1px; }
+        .subtitle { font-size: 1.2rem; color: var(--accent); margin-top: 1rem; }
+        
+        /* Cursor Animation */
+        .cursor { display: inline-block; width: 10px; height: 1.5rem; background: var(--accent); animation: blink 1s infinite; vertical-align: middle; }
+        @keyframes blink { 50% { opacity: 0; } }
+
+        /* Sections */
+        section { margin-bottom: 6rem; scroll-margin-top: 2rem; }
+        h2 { border-left: 4px solid var(--accent); padding-left: 1rem; margin-bottom: 2rem; font-size: 2rem; }
+
+        /* Tech Stack Grid */
+        .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 1rem; }
+        .tech-item { background: var(--bg-card); padding: 0.5rem; text-align: center; border-radius: 4px; font-family: var(--font-mono); font-size: 0.9rem; border: 1px solid transparent; transition: 0.2s;}
+        .tech-item:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+
+        /* Projects with Images */
+        .project-card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+            overflow: hidden;
+        }
+        .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+        
+        .project-thumbnail {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid #334155;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+        .project-card:hover .project-thumbnail { opacity: 1; }
+
+        .project-content { padding: 2rem; }
+
+        .project-links { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.9rem; }
+        .project-links a { margin-right: 1.5rem; }
+        
+        .tag { 
+            display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: rgba(56, 189, 248, 0.1); color: var(--accent); margin-right: 8px; margin-bottom: 10px; font-family: var(--font-mono);
+        }
+
+        /* IDE Code Window Style */
+        .code-window {
+            background: var(--code-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .window-bar {
+            background: #334155;
+            padding: 0.5rem 1rem;
+            display: flex;
+            gap: 8px;
+        }
+        .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+        .red { background: #ef4444; } .yellow { background: #f59e0b; } .green { background: #22c55e; }
+        
+        pre { margin: 0; padding: 1.5rem; overflow-x: auto; color: #e2e8f0; font-family: var(--font-mono); font-size: 0.9rem; }
+        .keyword { color: #c084fc; } .string { color: #86efac; } .function { color: #38bdf8; } .comment { color: #64748b; font-style: italic; }
+
+        /* Contact Section Styling */
+        .contact-section { text-align: center; max-width: 600px; margin: 0 auto 6rem; }
+        .btn-main {
+            display: inline-block;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-family: var(--font-mono);
+            margin-top: 2rem;
+            font-size: 1.1rem;
+            transition: all 0.2s ease-in-out;
+        }
+        .btn-main:hover { background: rgba(56, 189, 248, 0.1); transform: scale(1.05); }
+        .social-links { margin-top: 3rem; display: flex; justify-content: center; gap: 2rem; font-family: var(--font-mono); }
+
+        /* Footer */
+        footer { margin-bottom: 2rem; }
+
+        /* Mobile response */
+        @media (max-width: 600px) {
+            header { flex-direction: column; text-align: center; padding-top: 3rem;}
+            h2 { border-left: none; border-bottom: 4px solid var(--accent); padding-bottom: 0.5rem; padding-left: 0;}
+            .avatar { width: 120px; height: 120px; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="me.jpg" alt="Ratan Kalita Profile Picture" class="avatar">
+            <div>
+                <p class="mono" style="color: var(--accent);">Hi, my name is</p>
+                <h1>Ratan Kalita<span class="cursor"></span></h1>
+                <p class="subtitle">> Full Stack Developer | Python Enthusiast | Builder</p>
+            </div>
+        </header>
+
+        <section id="about">
+            <h2>01. About Me</h2>
+            <p>
+                I am a developer focused on solving real-world problems through clean code. 
+                My journey sits at the intersection of <strong>data analysis</strong> and <strong>web development</strong>. 
+            </p>
+            <p>
+                Whether I'm building intuitive user interfaces for clinical workflows or writing Python scripts 
+                to analyze financial data, I enjoy the process of turning complex logic into usable products.
+            </p>
+        </section>
+
+        <section id="stack">
+            <h2>02. Tech Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">Python</div>
+                <div class="tech-item">JavaScript</div>
+                <div class="tech-item">HTML5/CSS3</div>
+                <div class="tech-item">Pandas</div>
+                <div class="tech-item">OpenCV</div>
+                <div class="tech-item">Git</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>03. Featured Projects</h2>
+            
+            <div class="project-card">
+                <img src="project1.png" alt="Clinic Management Application Interface" class="project-thumbnail">
+                <div class="project-content">
+                    <div>
+                        <span class="tag">Web Development</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <h3>Clinic Management Application</h3>
+                    <p>
+                        A comprehensive web application designed to digitize patient records for eye clinics. 
+                        The system streamlines the entire patient journey, from initial registration to optometrist workups.
+                    </p>
+                    <div class="project-links">
+                        <a href="#">[View Code]</a>
+                        <a href="#">[Live Demo]</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                 <img src="project2.png" alt="Financial Trading Backtester Chart" class="project-thumbnail">
+                <div class="project-content">
+                    <div>
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Analysis</span>
+                    </div>
+                    <h3>Algorithmic Trading Backtester</h3>
+                    <p>
+                        A robust analytical tool for validating financial trading strategies. 
+                        The script processes historical market data to simulate trade execution and calculate ROI.
+                    </p>
+                    <div class="project-links">
+                        <a href="#">[View Code]</a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="project-card">
+                 <img src="project3.png" alt="Vehicle Registration Recognition Output" class="project-thumbnail">
+                <div class="project-content">
+                    <div>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Image Processing</span>
+                    </div>
+                    <h3>Vehicle Registration Recognition</h3>
+                    <p>
+                        An image processing utility capable of analyzing low-quality inputs to extract vehicle information using edge detection techniques.
+                    </p>
+                    <div class="project-links">
+                        <a href="#">[View Code]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="snippets">
+            <h2>04. Code Snippets</h2>
+            <p>I prioritize readability and efficiency. Here is a sample of my Python style:</p>
+            
+            <div class="code-window">
+                <div class="window-bar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre><code><span class="keyword">def</span> <span class="function">calculate_metrics</span>(data):
+    <span class="comment"># Analyze historical performance</span>
+    <span class="keyword">if not</span> data:
+        <span class="keyword">return</span> <span class="string">"No data found"</span>
+    
+    roi = (data[<span class="string">'close'</span>] - data[<span class="string">'open'</span>]) / data[<span class="string">'open'</span>]
+    <span class="keyword">return</span> <span class="function">round</span>(roi, 2)</code></pre>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 style="border: none; margin-bottom: 1rem;">05. Get In Touch</h2>
+            <p>
+                I am currently open to new opportunities. Whether you have a question about my code, 
+                want to collaborate on a project, or just want to say hi, I'll try my best to get back to you!
+            </p>
+            
+            <a href="mailto:ratan.kalita@gmail.com" class="btn-main">Say Hello</a>
+
+            <div class="social-links">
+                <a href="https://linkedin.com/in/ratankalita" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/ratankalita-lgtm" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://twitter.com/ratankalita" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </div>
+        </section>
+
+        <footer>
+            <p class="mono" style="text-align: center; font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Ratan Kalita. Built with HTML & CSS.
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
