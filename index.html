@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Ratan Kalita - Full Stack Developer and Python Enthusiast specializing in Data Analysis and Web Development.">
-    <title>Ratan Kalita | Developer Portfolio</title>
+    <meta name="description" content="Ratan Kalita - Systems Architect, Builder, and Python Developer from Guwahati.">
+    <title>Ratan Kalita | Workshop</title>
     <style>
         :root {
-            --bg-body: #0f172a;
+            --bg-body: #0b1120;
             --bg-card: #1e293b;
             --text-main: #94a3b8;
             --text-header: #f8fafc;
-            --accent: #38bdf8; /* Cyan */
-            --accent-secondary: #818cf8; /* Indigo */
+            --accent: #38bdf8;
+            --accent-secondary: #818cf8;
             --code-bg: #020617;
             --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             --font-mono: "Fira Code", "Courier New", Courier, monospace;
@@ -20,9 +20,7 @@
 
         * { box-sizing: border-box; }
 
-        html {
-            scroll-behavior: smooth; /* Enables smooth scrolling for anchor links */
-        }
+        html { scroll-behavior: smooth; }
 
         body {
             background-color: var(--bg-body);
@@ -36,13 +34,11 @@
         
         a { color: var(--accent); text-decoration: none; transition: 0.2s; }
         a:hover { color: var(--accent-secondary); }
-        /* Accessibility: Focus styles for keyboard navigation */
         a:focus { outline: 2px dashed var(--accent); outline-offset: 4px; }
 
         .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
         img { max-width: 100%; height: auto; display: block; }
 
-        /* Hero Section With Avatar */
         header { padding: 6rem 0 4rem; display: flex; align-items: center; gap: 2rem;}
         .avatar { 
             width: 150px; height: 150px; 
@@ -54,20 +50,16 @@
         h1 { font-size: 3.5rem; margin: 0; letter-spacing: -1px; }
         .subtitle { font-size: 1.2rem; color: var(--accent); margin-top: 1rem; }
         
-        /* Cursor Animation */
         .cursor { display: inline-block; width: 10px; height: 1.5rem; background: var(--accent); animation: blink 1s infinite; vertical-align: middle; }
         @keyframes blink { 50% { opacity: 0; } }
 
-        /* Sections */
         section { margin-bottom: 6rem; scroll-margin-top: 2rem; }
         h2 { border-left: 4px solid var(--accent); padding-left: 1rem; margin-bottom: 2rem; font-size: 2rem; }
 
-        /* Tech Stack Grid */
-        .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 1rem; }
+        .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; }
         .tech-item { background: var(--bg-card); padding: 0.5rem; text-align: center; border-radius: 4px; font-family: var(--font-mono); font-size: 0.9rem; border: 1px solid transparent; transition: 0.2s;}
         .tech-item:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
-        /* Projects with Images */
         .project-card {
             background: var(--bg-card);
             border-radius: 8px;
@@ -97,7 +89,6 @@
             display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: rgba(56, 189, 248, 0.1); color: var(--accent); margin-right: 8px; margin-bottom: 10px; font-family: var(--font-mono);
         }
 
-        /* IDE Code Window Style */
         .code-window {
             background: var(--code-bg);
             border-radius: 8px;
@@ -116,7 +107,6 @@
         pre { margin: 0; padding: 1.5rem; overflow-x: auto; color: #e2e8f0; font-family: var(--font-mono); font-size: 0.9rem; }
         .keyword { color: #c084fc; } .string { color: #86efac; } .function { color: #38bdf8; } .comment { color: #64748b; font-style: italic; }
 
-        /* Contact Section Styling */
         .contact-section { text-align: center; max-width: 600px; margin: 0 auto 6rem; }
         .btn-main {
             display: inline-block;
@@ -132,115 +122,135 @@
         .btn-main:hover { background: rgba(56, 189, 248, 0.1); transform: scale(1.05); }
         .social-links { margin-top: 3rem; display: flex; justify-content: center; gap: 2rem; font-family: var(--font-mono); }
 
-        /* Footer */
         footer { margin-bottom: 2rem; }
 
-        /* Mobile response */
         @media (max-width: 600px) {
             header { flex-direction: column; text-align: center; padding-top: 3rem;}
             h2 { border-left: none; border-bottom: 4px solid var(--accent); padding-bottom: 0.5rem; padding-left: 0;}
             .avatar { width: 120px; height: 120px; }
         }
-
     </style>
 </head>
 <body>
 
     <div class="container">
         <header>
-            <img src="me.jpg" alt="Ratan Kalita Profile Picture" class="avatar">
+            <img src="me.jpg" alt="Ratan Kalita" class="avatar">
             <div>
-                <p class="mono" style="color: var(--accent);">Hi, my name is</p>
+                <p class="mono" style="color: var(--accent);">Hi, I'm</p>
                 <h1>Ratan Kalita<span class="cursor"></span></h1>
-                <p class="subtitle">> Full Stack Developer | Python Enthusiast | Builder</p>
+                <p class="subtitle">> Systems Architect | Translator | Builder</p>
             </div>
         </header>
 
         <section id="about">
             <h2>01. About Me</h2>
             <p>
-                I am a developer focused on solving real-world problems through clean code. 
-                My journey sits at the intersection of <strong>data analysis</strong> and <strong>web development</strong>. 
+                I build things that translate chaos into clarity—whether it's a patient's spoken dialect into a clinical note, 
+                a river's discharge data into ambient music, or a doctor's prescription into an offline PDF with a pharmacy QR. 
             </p>
             <p>
-                Whether I'm building intuitive user interfaces for clinical workflows or writing Python scripts 
-                to analyze financial data, I enjoy the process of turning complex logic into usable products.
+                I work in Python, JavaScript, and whatever layer sits between the problem and the solution. I build for the 
+                flow state, not for the market. My tools live in drawers, not in dashboards.
             </p>
         </section>
 
         <section id="stack">
-            <h2>02. Tech Stack</h2>
+            <h2>02. The Engine Room</h2>
             <div class="tech-grid">
                 <div class="tech-item">Python</div>
                 <div class="tech-item">JavaScript</div>
                 <div class="tech-item">HTML5/CSS3</div>
-                <div class="tech-item">Pandas</div>
-                <div class="tech-item">OpenCV</div>
+                <div class="tech-item">Flask</div>
+                <div class="tech-item">Playwright</div>
+                <div class="tech-item">NumPy</div>
+                <div class="tech-item">SciPy</div>
+                <div class="tech-item">FastAPI</div>
                 <div class="tech-item">Git</div>
+                <div class="tech-item">Tailwind</div>
             </div>
         </section>
 
         <section id="projects">
-            <h2>03. Featured Projects</h2>
+            <h2>03. Built Artifacts</h2>
             
             <div class="project-card">
-                <img src="project1.png" alt="Clinic Management Application Interface" class="project-thumbnail">
+                <img src="project1.png" alt="Clinical Rx Engine Interface" class="project-thumbnail">
                 <div class="project-content">
                     <div>
-                        <span class="tag">Web Development</span>
-                        <span class="tag">JavaScript</span>
+                        <span class="tag">Offline-First</span>
+                        <span class="tag">Ophthalmology</span>
                     </div>
-                    <h3>Clinic Management Application</h3>
+                    <h3>Clinical Rx Engine</h3>
                     <p>
-                        A comprehensive web application designed to digitize patient records for eye clinics. 
-                        The system streamlines the entire patient journey, from initial registration to optometrist workups.
+                        A offline-first prescribing assistant for ophthalmologists. Generates clean, multilingual PDFs 
+                        with QR-coded pharmacy handoffs. Learned margins and local language translations built in.
                     </p>
                     <div class="project-links">
-                        <a href="#">[View Code]</a>
-                        <a href="#">[Live Demo]</a>
+                        <a href="https://ratankalita.pythonanywhere.com/waitlist">[Live]</a>
                     </div>
                 </div>
             </div>
 
             <div class="project-card">
-                 <img src="project2.png" alt="Financial Trading Backtester Chart" class="project-thumbnail">
+                 <img src="project2.png" alt="Bhasha Bridge Voice Scribe" class="project-thumbnail">
                 <div class="project-content">
                     <div>
-                        <span class="tag">Python</span>
-                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Voice AI</span>
+                        <span class="tag">Healthcare</span>
                     </div>
-                    <h3>Algorithmic Trading Backtester</h3>
+                    <h3>Bhasha Bridge: Clinical Scribe</h3>
                     <p>
-                        A robust analytical tool for validating financial trading strategies. 
-                        The script processes historical market data to simulate trade execution and calculate ROI.
+                        A voice-to-structured-HPI tool that listens to a patient speaking in a local dialect 
+                        (Assamese, Hindi, Bengali) and outputs a clean, bulleted clinical note in English.
                     </p>
                     <div class="project-links">
-                        <a href="#">[View Code]</a>
+                        <a href="#">[Private Beta]</a>
                     </div>
                 </div>
             </div>
 
              <div class="project-card">
-                 <img src="project3.png" alt="Vehicle Registration Recognition Output" class="project-thumbnail">
+                 <img src="project3.png" alt="Brahmaputra Sonification Album" class="project-thumbnail">
                 <div class="project-content">
                     <div>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">Image Processing</span>
+                        <span class="tag">Data Sonification</span>
+                        <span class="tag">Ambient</span>
                     </div>
-                    <h3>Vehicle Registration Recognition</h3>
+                    <h3>Brahmaputra Sonification</h3>
                     <p>
-                        An image processing utility capable of analyzing low-quality inputs to extract vehicle information using edge detection techniques.
+                        A 12-track ambient album generated from real-time river discharge and rainfall data. 
+                        Translates the Brahmaputra's seasonal flow into a pentatonic MIDI score, complete with 
+                        stereo delay and sliding bass.
                     </p>
                     <div class="project-links">
-                        <a href="#">[View Code]</a>
+                        <a href="#">[Listen]</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                 <img src="project4.png" alt="Automated Trading Bot" class="project-thumbnail">
+                <div class="project-content">
+                    <div>
+                        <span class="tag">Automation</span>
+                        <span class="tag">Finance</span>
+                    </div>
+                    <h3>Automated Trading Bot (Private)</h3>
+                    <p>
+                        A fully automated Python-based execution engine that trades via API, manages risk, 
+                        and generates consistent cash flow. The bot quietly runs in the background while I sit by the river.
+                    </p>
+                    <div class="project-links">
+                        <a href="#">[Private]</a>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="snippets">
-            <h2>04. Code Snippets</h2>
-            <p>I prioritize readability and efficiency. Here is a sample of my Python style:</p>
+            <h2>04. Code Philosophy</h2>
+            <p>I write code to translate data into sound, speech into text, and chaos into structure.</p>
             
             <div class="code-window">
                 <div class="window-bar">
@@ -248,29 +258,26 @@
                     <span class="dot yellow"></span>
                     <span class="dot green"></span>
                 </div>
-                <pre><code><span class="keyword">def</span> <span class="function">calculate_metrics</span>(data):
-    <span class="comment"># Analyze historical performance</span>
-    <span class="keyword">if not</span> data:
-        <span class="keyword">return</span> <span class="string">"No data found"</span>
-    
-    roi = (data[<span class="string">'close'</span>] - data[<span class="string">'open'</span>]) / data[<span class="string">'open'</span>]
-    <span class="keyword">return</span> <span class="function">round</span>(roi, 2)</code></pre>
+                <pre><code><span class="keyword">def</span> <span class="function">translate_river_to_music</span>(water_level):
+    <span class="comment"># Map the river's mood to a pentatonic frequency</span>
+    norm = (water_level - min_flow) / (max_flow - min_flow)
+    scale_index = int(norm * (len(musical_scale) - 1))
+    <span class="keyword">return</span> musical_scale[scale_index]</code></pre>
             </div>
         </section>
 
         <section id="contact" class="contact-section">
-            <h2 style="border: none; margin-bottom: 1rem;">05. Get In Touch</h2>
+            <h2 style="border: none; margin-bottom: 1rem;">05. Reach Out</h2>
             <p>
-                I am currently open to new opportunities. Whether you have a question about my code, 
-                want to collaborate on a project, or just want to say hi, I'll try my best to get back to you!
+                If you have a question about a project, or an idea that sits between water and code, 
+                feel free to reach out.
             </p>
             
             <a href="mailto:ratan.kalita@gmail.com" class="btn-main">Say Hello</a>
 
             <div class="social-links">
-                <a href="https://linkedin.com/in/ratankalita" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://github.com/ratankalita-lgtm" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://twitter.com/ratankalita" target="_blank" rel="noopener noreferrer">Twitter</a>
+                <a href="https://ratankalita.pythonanywhere.com" target="_blank" rel="noopener noreferrer">Workshop</a>
             </div>
         </section>
 
